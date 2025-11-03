@@ -1,0 +1,119 @@
+* {
+    background-color: lightblue;
+    border-radius: 0 auto;
+    box-sizing: border-box;
+    font-family: tahoma;
+    border: 10% solid;
+}
+
+h1 {
+    
+    display: inline-block;
+    justify-content: center;
+    padding: 10px;
+    align-items:center;
+    vertical-align: top;
+    margin: 20px;
+
+}
+
+.logo img {
+    width: 100px;
+    border-radius: 15%;
+
+}
+
+.about a {
+    text-align: right;
+    display: inline-block;
+    font-weight: bold;
+    gap: 4px;
+
+}
+
+p {
+    text-align: center;
+    display: block;
+    font-size: large;
+
+}
+
+.content img {
+    width: 250px;
+    margin-right: auto;
+    border-radius: 15%;
+
+}
+
+.img img {
+    width: 100px;
+    margin-right: auto;
+
+}
+
+content {
+    display: flex;
+    margin: left auto;
+
+}
+
+.bore img {
+    width: 480px;
+    border-radius: 15%;
+    
+}
+
+h3 {
+    display: block;
+    text-align: center;
+}
+
+.contact {
+    text-align: center;
+    display: block;
+    font-size: large;
+}
+
+.form {
+
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+}
+
+.images img {
+    width: 670px;
+    margin: auto;
+    gap: 23px;
+    height: 350px;
+    display: flex;
+    max-width: 1000%;
+    justify-content: center;
+    border-radius: 15%;
+    display: inline;
+    border-style: groove;
+}
+
+p {
+    font-size: large;
+}
+
+a {
+    text-align: center;
+    display: block;
+    
+    
+}
+.images{
+    display: flex;
+    border: 4px;
+    padding: 12px;
+    gap: 10px;
+    overflow: hidden;
+}
+.bore{
+    display: flex;
+
+}
